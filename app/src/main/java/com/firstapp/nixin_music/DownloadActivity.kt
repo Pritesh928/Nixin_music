@@ -14,11 +14,11 @@ class DownloadActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_download)
-        val recycler =
-            findViewById<RecyclerView>(R.id.downloadRecycler)
+//        val recycler =
+//            findViewById<RecyclerView>(R.id.downloadRecycler)
 
-        recycler.layoutManager =
-            LinearLayoutManager(this)
+//        recycler.layoutManager =
+//            LinearLayoutManager(this)
 
         val downloads = listOf(
             DownloadSong(
@@ -130,17 +130,17 @@ class DownloadActivity : AppCompatActivity() {
             )
         )
 
-        recycler.adapter =
-            DownloadAdapter(downloads)
-        findViewById<ImageButton>(R.id.searchpage).setOnClickListener {
-            startActivity(Intent(this, SearchActivity::class.java))
-        }
-        findViewById<ImageButton>(R.id.downloads).setOnClickListener {
-            startActivity(Intent(this, DownloadActivity::class.java))
-        }
-        findViewById<ImageButton>(R.id.library).setOnClickListener {
-            startActivity(Intent(this, MainActivity::class.java))
-        }
+//        recycler.adapter =
+//            DownloadAdapter(downloads)
+//        findViewById<ImageButton>(R.id.searchpage).setOnClickListener {
+//            startActivity(Intent(this, SearchActivity::class.java))
+//        }
+//        findViewById<ImageButton>(R.id.downloads).setOnClickListener {
+//            startActivity(Intent(this, DownloadActivity::class.java))
+//        }
+//        findViewById<ImageButton>(R.id.library).setOnClickListener {
+//            startActivity(Intent(this, MainActivity::class.java))
+//        }
     }
     @Deprecated("Deprecated in Java")
     override fun onBackPressed() {

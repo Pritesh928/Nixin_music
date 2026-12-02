@@ -41,7 +41,7 @@
             android:fontFamily="sans-serif-black"
             android:maxLines="1"
             android:text="Song Title"
-            android:textColor="#323232"
+            android:textColor="#B5DFDF"
             android:textSize="14sp"
             android:textStyle="bold" />
 
@@ -57,7 +57,7 @@
             android:fontFamily="sans-serif-medium"
             android:maxLines="1"
             android:text="Artist"
-            android:textColor="#80000000"
+            android:textColor="#80BBD4FF"
             android:textSize="13sp" />
 
     </RelativeLayout>
